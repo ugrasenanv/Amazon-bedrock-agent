@@ -1,4 +1,4 @@
-# Amazon Bedrock AgentCore
+# Using Amazon Bedrock AgentCore
 
 
 ## Overview
