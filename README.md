@@ -1,4 +1,4 @@
-# Mastering Amazon Bedrock AgentCore
+# Amazon Bedrock AgentCore
 
 Official code repository for the Udemy course on building production-ready AI agents using Amazon Bedrock AgentCore.
 
