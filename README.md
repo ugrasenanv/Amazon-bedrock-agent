@@ -3,7 +3,7 @@
 
 ## Overview
 
-This comprehensive course teaches you how to build enterprise-grade AI agents using Amazon Bedrock AgentCore. Through hands-on implementation of an AI Travel Companion application, you'll master all seven core components of the AgentCore framework and learn how to deploy production-ready AI solutions on AWS.
+Implementation of an AI Travel Companion application,
 
 ## What You'll Build
 
